@@ -54,8 +54,9 @@ const IndexPage = () => {
             src="../images/hero-bg.png"
             alt=""
             layout="fullWidth"
+            quality={95}
             style={{ position: "absolute", inset: 0 }}
-            imgStyle={{ objectFit: "cover", objectPosition: "center 58%" }}
+            imgStyle={{ objectFit: "cover", objectPosition: "center 70%" }}
             placeholder="blurred"
           />
           <div className="hero__overlay" />

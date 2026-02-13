@@ -15,8 +15,8 @@
   --color-bg: #ffffff;
   --color-bg-alt: #f7fafc;
   --color-border: #e2e8f0;
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'DM Serif Display', Georgia, serif;
   --max-width: 1100px;
 }
 
@@ -155,11 +155,11 @@ a:hover {
 .hero {
   min-height: 100vh;
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: center;
   text-align: center;
   color: white;
-  padding: 6rem 1.5rem 4rem;
+  padding: 6rem 1.5rem 6rem;
   position: relative;
   overflow: hidden;
 }
@@ -173,7 +173,7 @@ a:hover {
 .hero__overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(26, 54, 93, 0.85) 0%, rgba(42, 74, 127, 0.75) 100%);
+  background: linear-gradient(135deg, rgba(26, 54, 93, 0.3) 0%, rgba(42, 74, 127, 0.2) 100%);
   z-index: 1;
 }
 
@@ -181,6 +181,7 @@ a:hover {
   position: relative;
   z-index: 2;
   max-width: 700px;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5), 0 1px 3px rgba(0, 0, 0, 0.3);
 }
 
 .hero__logo {
@@ -189,12 +190,13 @@ a:hover {
 }
 
 .hero__tagline {
-  font-size: 0.875rem;
+  font-size: 1rem;
   text-transform: uppercase;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.25em;
   color: var(--color-accent);
   margin-bottom: 1.5rem;
-  font-weight: 600;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.6), 0 0 20px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.7);
 }
 
 .hero__title {
@@ -206,10 +208,12 @@ a:hover {
 }
 
 .hero__description {
-  font-size: 1.2rem;
-  line-height: 1.8;
-  opacity: 0.9;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  opacity: 1;
   margin-bottom: 2.5rem;
+  font-weight: 500;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7), 0 0 20px rgba(0, 0, 0, 0.5);
 }
 
 .hero__cta {
@@ -222,6 +226,7 @@ a:hover {
   font-size: 0.95rem;
   letter-spacing: 0.03em;
   transition: transform 0.2s, box-shadow 0.2s;
+  text-shadow: none;
 }
 
 .hero__cta:hover {
